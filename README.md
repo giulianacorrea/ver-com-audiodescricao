@@ -17,3 +17,7 @@ A primeira versão foi feita no **Nicepage**. Esta versão usa **HTML, CSS e um 
 ***
 ## Como usar o site?
 Basta visitar https://ver-com-audiodescricao.vercel.app/ para explorar e consumir nosso conteúdo.
+
+## Licença
+
+O código deste site está sob a [licença MIT](LICENSE). Ela não vale para os textos, os áudios, as fotos, os logotipos e os prints, que pertencem aos seus autores. A fonte Atkinson Hyperlegible tem [licença própria](fonts/LICENSE.txt).
