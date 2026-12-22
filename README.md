@@ -1,8 +1,10 @@
-# 🎧 Seu Site de Audiodescrição
+# 🎧 Ver com audiodescrição
 ## Bem-vindo ao repositório do *Ver com audiodescrição*!
 Este é um projeto dedicado a tornar o conteúdo visual mais acessível para pessoas com deficiência visual e baixa visão através da *audiodescrição*. 
 ### Sobre o site:
 Foi desenvolvido como produto final da minha pesquisa de Iniciação Cientifica (PIBIC/CNPQ) e também para a conclusão do curso técnico em informática(IFAM). O projeto tem como objetivo promover acessibilidade por meio da audiodescrição, tornando obras audiovisuais mais inclusivas para pessoas com deficiência visual.
+
+O site foi feito no **Nicepage**. Este repositório guarda uma cópia parcial do código: a versão completa é a do site publicado.
 ***
 ## 📁 O que você encontrará no site?
 * 🎧**O que é a Audiodescrição**: Uma introdução clara sobre o conceito e sua importância.
