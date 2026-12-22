@@ -24,3 +24,14 @@ if (formulario) {
     window.location.href = `mailto:correagiuliana30@gmail.com?subject=${assunto}&body=${texto}`;
   });
 }
+
+// Quando a página abre direto em uma seção, corrige a posição depois que tudo carrega.
+let mexeu = false;
+['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach((tipo) => {
+  window.addEventListener(tipo, () => { mexeu = true; }, { once: true, passive: true });
+});
+window.addEventListener('load', async () => {
+  await document.fonts.ready;
+  const secao = document.getElementById(window.location.hash.slice(1));
+  if (secao && !mexeu) secao.scrollIntoView({ behavior: 'instant' });
+});
