@@ -94,14 +94,13 @@ iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; backgroun
 
 /* Autora */
 .autora { background: var(--claro); }
-.autora .largura { display: grid; grid-template-columns: 1fr 1.7fr; gap: 64px; padding-block: 88px; align-items: start; }
+.autora .largura { display: grid; grid-template-columns: 1fr 1.9fr; gap: 64px; padding-block: 88px; align-items: center; }
 .autora-lado { position: sticky; top: 84px; }
-.autora-lado img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.autora-lado img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .nome { margin: 14px 0 28px; font-size: 1.45rem; font-weight: 700; color: var(--indigo); }
 dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 16px 28px; margin: 0 0 32px; padding-block: 20px; border-block: 1px solid var(--linha); }
 dt { font-size: 1rem; }
 dd { margin: 0; font-weight: 700; color: var(--noite); }
-.dedicatoria { margin: 32px 0 0; font-size: 1.45rem; line-height: 1.4; font-weight: 700; color: var(--noite); }
 
 /* Feedback */
 .contato { background: var(--noite); color: #fff; }
