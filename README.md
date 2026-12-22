@@ -16,4 +16,4 @@ A primeira versão foi feita no **Nicepage**. Esta versão usa apenas **HTML e C
 *  👩**Sobre a autora**: Breve apresentação pessoal e motivação por trás do projeto.
 ***
 ## Como usar o site?
-Basta visitar *https://vercomaudiodescricao.nicepage.io/* para explorar e consumir nosso contéudo.
+Basta visitar <https://ver-com-audiodescricao.vercel.app> para explorar e consumir nosso conteúdo.
