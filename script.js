@@ -8,16 +8,7 @@ figuras.forEach((figura) => {
   figura.append(legenda);
 });
 
-const barra = document.createElement('div');
-barra.className = 'ver-descricoes';
-barra.innerHTML = `
-  <div class="largura">
-    <button type="button">Mostrar descrições das imagens</button>
-    <p>Veja na tela o que o leitor de tela conta.</p>
-  </div>`;
-document.querySelector('.topo').after(barra);
-
-const botao = barra.querySelector('button');
+const botao = document.querySelector('.ver-descricoes button');
 botao.addEventListener('click', () => {
   const mostrar = document.body.classList.toggle('mostrar');
   botao.textContent = mostrar ? 'Esconder descrições das imagens' : 'Mostrar descrições das imagens';
