@@ -4,7 +4,7 @@ Este é um projeto dedicado a tornar o conteúdo visual mais acessível para pes
 ### Sobre o site:
 Foi desenvolvido como produto final da minha pesquisa de Iniciação Cientifica (PIBIC/CNPQ) e também para a conclusão do curso técnico em informática(IFAM). O projeto tem como objetivo promover acessibilidade por meio da audiodescrição, tornando obras audiovisuais mais inclusivas para pessoas com deficiência visual.
 
-A primeira versão foi feita no **Nicepage**. Esta versão usa apenas **HTML e CSS**, com descrição em todas as imagens. Para ver no computador, basta abrir o arquivo `index.html`.
+A primeira versão foi feita no **Nicepage**. Esta versão usa **HTML, CSS e um pouco de JavaScript**. Todas as imagens têm descrição, e um botão mostra essas descrições na tela. A fonte é a Atkinson Hyperlegible, criada para pessoas com baixa visão. Para ver no computador, basta abrir o arquivo `index.html`.
 ***
 ## 📁 O que você encontrará no site?
 * 🎧**O que é a Audiodescrição**: Uma introdução clara sobre o conceito e sua importância.

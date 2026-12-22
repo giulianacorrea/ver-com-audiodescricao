@@ -9,13 +9,14 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
-    <div class="logos">
-      <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
-      <img src="images/cnpq.png" alt="CNPq">
-    </div>
-    <nav aria-label="Menu principal">
-      <ul>
+  <header class="topo">
+    <div class="largura">
+      <a class="logos" href="index.html" aria-label="Ver com audiodescrição, página inicial">
+        <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
+        <img src="images/cnpq.png" alt="CNPq">
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
         <li><a href="index.html#introducao">Introdução</a></li>
         <li><a href="index.html#comosurgiu">Como surgiu?</a></li>
         <li><a href="index.html#leis">Leis</a></li>
@@ -23,41 +24,57 @@
         <li><a href="index.html#onde">Onde se encontra?</a></li>
         <li><a href="index.html#autora">Sobre a autora</a></li>
         <li><a href="index.html#contato">Feedback</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="conteudo">
-    <div class="audio">
-      <p id="ouca">Ouça a página</p>
-      <audio controls preload="metadata" src="files/extensoes.mp3" aria-labelledby="ouca"></audio>
-    </div>
 
-    <h1>Extensões e audiodescrição</h1>
-    <p>As extensões existentes nos diversos navegadores desempenham um papel importante na melhoria da acessibilidade digital, especialmente para pessoas com deficiência visual. Ao oferecerem audiodescrição, essas ferramentas permitem que textos, imagens e outros elementos visuais sejam traduzidos em áudio, facilitando a navegação na web. Isso garante que todos, independentemente de suas habilidades visuais, possam acessar, compreender e interagir com o conteúdo online, promovendo uma experiência mais inclusiva e equitativa no ambiente digital.</p>
-    <p>Vejam a seguir 3 extensões que utilizam esse recurso tecnológico:</p>
+    <div class="abertura-interna">
+      <div class="largura">
+        <h1>Extensões e audiodescrição</h1>
+        <p>As extensões existentes nos diversos navegadores desempenham um papel importante na melhoria da acessibilidade digital, especialmente para pessoas com deficiência visual. Ao oferecerem audiodescrição, essas ferramentas permitem que textos, imagens e outros elementos visuais sejam traduzidos em áudio, facilitando a navegação na web. Isso garante que todos, independentemente de suas habilidades visuais, possam acessar, compreender e interagir com o conteúdo online, promovendo uma experiência mais inclusiva e equitativa no ambiente digital.</p>
+      <div class="audio">
+        <p id="ouca">Ouça a página</p>
+        <audio controls preload="metadata" src="files/extensoes.mp3" aria-labelledby="ouca"></audio>
+      </div>
+      </div>
+    </div>
+    <div class="largura">
+    <p class="chamada">Vejam a seguir 3 extensões que utilizam esse recurso tecnológico:</p>
     <div class="cartoes">
       <article>
         <h2>Read Aloud</h2>
-        <img src="images/read-aloud.png" alt="Read Aloud na loja do Chrome: nota 4,2 e 4 milhões de usuários">
+        <figure class="descrita"><img src="images/read-aloud.png" alt="Read Aloud na loja do Chrome: nota 4,2 e 4 milhões de usuários"></figure>
         <p>Read Aloud é uma extensão que utiliza a tecnologia de conversão de texto em voz (TTS) para transformar o texto da página de web em áudio. Um ponto negativo é que essa extensão não faz leitura de imagem.</p>
       </article>
       <article>
         <h2>Screen Reader</h2>
-        <img src="images/screen-reader.png" alt="Screen Reader na loja do Chrome: nota 2,5 com 1,1 mil avaliações">
+        <figure class="descrita"><img src="images/screen-reader.png" alt="Screen Reader na loja do Chrome: nota 2,5 com 1,1 mil avaliações"></figure>
         <p>Essa extensão faz parte do Google, conhecida como "leitor de tela do Chrome". Funciona apenas no navegador Chrome e é utilizada para ler os conteúdos em voz alta. Um ponto positivo é que pode converter a página em áudio ou braile.</p>
       </article>
       <article>
         <h2>ImageAlt Text Reader</h2>
-        <img src="images/image-alt-text-viewer.png" alt="Image Alt Text Viewer na loja do Chrome: nota 4,3 e 30 mil usuários">
+        <figure class="descrita"><img src="images/image-alt-text-viewer.png" alt="Image Alt Text Viewer na loja do Chrome: nota 4,3 e 30 mil usuários"></figure>
         <p>Essa extensão permite que o usuário veja o texto alternativo de todas as imagens de uma página web. Além disso, a extensão indica se a imagem está sem texto ou atributo alt. "Alt" é um atributo HTML.</p>
       </article>
     </div>
-    <p><a href="index.html#onde">Voltar para a página inicial</a></p>
+    <nav class="outros" aria-label="Outros meios">
+      <h2>Veja também</h2>
+      <ul>
+        <li><a href="museus.html">Museus</a></li>
+        <li><a href="redes-sociais.html">Redes sociais</a></li>
+        <li><a href="cinema.html">Cinema</a></li>
+        <li><a href="index.html">Página inicial</a></li>
+      </ul>
+    </nav>
+    </div>
   </main>
 
-  <footer>
+  <footer class="rodape">
     <p>Ver com audiodescrição, por Giuliana Ferreira Corrêa</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

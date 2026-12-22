@@ -9,13 +9,14 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
-    <div class="logos">
-      <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
-      <img src="images/cnpq.png" alt="CNPq">
-    </div>
-    <nav aria-label="Menu principal">
-      <ul>
+  <header class="topo">
+    <div class="largura">
+      <a class="logos" href="index.html" aria-label="Ver com audiodescrição, página inicial">
+        <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
+        <img src="images/cnpq.png" alt="CNPq">
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
         <li><a href="index.html#introducao">Introdução</a></li>
         <li><a href="index.html#comosurgiu">Como surgiu?</a></li>
         <li><a href="index.html#leis">Leis</a></li>
@@ -23,37 +24,53 @@
         <li><a href="index.html#onde">Onde se encontra?</a></li>
         <li><a href="index.html#autora">Sobre a autora</a></li>
         <li><a href="index.html#contato">Feedback</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="conteudo">
 
-    <h1>Museus e audiodescrição</h1>
-    <p>Museus são instituições que preservam e exibem coleções de valor histórico, artístico, científico ou cultural para enriquecer o conhecimento do público. A audiodescrição é um recurso que torna essas experiências mais acessíveis para pessoas com deficiência visual, oferecendo descrições detalhadas das exposições e do ambiente, garantindo que todos os visitantes possam compreender e apreciar o conteúdo exibido.</p>
-    <p>Vejam a seguir 3 museus brasileiros que fazem uso desse recurso tecnológico:</p>
+    <div class="abertura-interna">
+      <div class="largura">
+        <h1>Museus e audiodescrição</h1>
+        <p>Museus são instituições que preservam e exibem coleções de valor histórico, artístico, científico ou cultural para enriquecer o conhecimento do público. A audiodescrição é um recurso que torna essas experiências mais acessíveis para pessoas com deficiência visual, oferecendo descrições detalhadas das exposições e do ambiente, garantindo que todos os visitantes possam compreender e apreciar o conteúdo exibido.</p>
+      </div>
+    </div>
+    <div class="largura">
+    <p class="chamada">Vejam a seguir 3 museus brasileiros que fazem uso desse recurso tecnológico:</p>
     <div class="cartoes">
       <article>
         <h2>Museu da Arte Contemporânea - USP</h2>
-        <img src="images/museu-usp.jpg" alt="Quadro A Negra, de Tarsila do Amaral, na parede do museu, com um QR code ao lado">
+        <figure class="descrita"><img src="images/museu-usp.jpg" alt="Quadro A Negra, de Tarsila do Amaral, na parede do museu, com um QR code ao lado"></figure>
         <p>No Museu, como retratado na imagem acima, encontra-se uma das mais renomadas obra de Tarsila do Amaral, intitulada "A negra", retratada em um quadro suspenso à parede com um qr code à sua direita, que leva até a descrição detalhada da exposição.</p>
       </article>
       <article>
         <h2>Museu Pelé - Santos</h2>
-        <img src="images/museu-pele.jpg" alt="Visitante aponta o celular para um QR code ao lado de uma foto em preto e branco com o número 1000">
+        <figure class="descrita"><img src="images/museu-pele.jpg" alt="Visitante aponta o celular para um QR code ao lado de uma foto em preto e branco com o número 1000"></figure>
         <p>O Museu festejou 10 anos, com nova exposição. Por meio do qr code, os visitantes são direcionados a plataforma Youtube, onde acessam diversos vídeos em Libras e com recursos de legenda, descrevendo detalhes da exposição e das imagens presentes.</p>
       </article>
       <article>
         <h2>Museu da Fotografia - Fortaleza</h2>
-        <img src="images/museu-fotografia.jpg" alt="Parede do museu com fotos em molduras, placas de texto e dois QR codes">
+        <figure class="descrita"><img src="images/museu-fotografia.jpg" alt="Parede do museu com fotos em molduras, placas de texto e dois QR codes"></figure>
         <p>O Museu da fotografia lançou em 2020 duas exposições. Preocupado com a acessibilidade o Procurador Díogenes Moura incluiu imagens táteis e com audiodescrição para que pessoas com deficiência visual aproveitem a mostra com quase 370 obras.</p>
       </article>
     </div>
-    <p><a href="index.html#onde">Voltar para a página inicial</a></p>
+    <nav class="outros" aria-label="Outros meios">
+      <h2>Veja também</h2>
+      <ul>
+        <li><a href="redes-sociais.html">Redes sociais</a></li>
+        <li><a href="extensoes.html">Extensões</a></li>
+        <li><a href="cinema.html">Cinema</a></li>
+        <li><a href="index.html">Página inicial</a></li>
+      </ul>
+    </nav>
+    </div>
   </main>
 
-  <footer>
+  <footer class="rodape">
     <p>Ver com audiodescrição, por Giuliana Ferreira Corrêa</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

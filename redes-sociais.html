@@ -9,13 +9,14 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
-    <div class="logos">
-      <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
-      <img src="images/cnpq.png" alt="CNPq">
-    </div>
-    <nav aria-label="Menu principal">
-      <ul>
+  <header class="topo">
+    <div class="largura">
+      <a class="logos" href="index.html" aria-label="Ver com audiodescrição, página inicial">
+        <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
+        <img src="images/cnpq.png" alt="CNPq">
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
         <li><a href="index.html#introducao">Introdução</a></li>
         <li><a href="index.html#comosurgiu">Como surgiu?</a></li>
         <li><a href="index.html#leis">Leis</a></li>
@@ -23,38 +24,54 @@
         <li><a href="index.html#onde">Onde se encontra?</a></li>
         <li><a href="index.html#autora">Sobre a autora</a></li>
         <li><a href="index.html#contato">Feedback</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="conteudo">
 
-    <h1>Redes sociais e audiodescrição</h1>
-    <p>As redes sociais conectam pessoas por meio de textos, imagens e vídeos, desempenhando um papel vital na comunicação moderna. Contudo, pessoas com deficiência visual podem encontrar barreiras para acessar esse tipo de conteúdo. A audiodescrição nas redes sociais oferece uma solução, fornecendo descrições detalhadas de imagens e vídeos, tornando-os acessíveis a todos. Dessa forma, promove-se a inclusão, permitindo que todos participem e interajam plenamente no ambiente digital.</p>
-    <p>Vejam a seguir 3 exemplos desse recurso tecnológico, na rede social Instagram:</p>
+    <div class="abertura-interna">
+      <div class="largura">
+        <h1>Redes sociais e audiodescrição</h1>
+        <p>As redes sociais conectam pessoas por meio de textos, imagens e vídeos, desempenhando um papel vital na comunicação moderna. Contudo, pessoas com deficiência visual podem encontrar barreiras para acessar esse tipo de conteúdo. A audiodescrição nas redes sociais oferece uma solução, fornecendo descrições detalhadas de imagens e vídeos, tornando-os acessíveis a todos. Dessa forma, promove-se a inclusão, permitindo que todos participem e interajam plenamente no ambiente digital.</p>
+      </div>
+    </div>
+    <div class="largura">
+    <p class="chamada">Vejam a seguir 3 exemplos desse recurso tecnológico, na rede social Instagram:</p>
     <div class="cartoes">
       <article>
         <h2>Samsung</h2>
-        <img src="images/samsung.jpg" alt="Post da Samsung no Instagram: uma tomada pergunta Oi, vem sempre aqui?, e um Galaxy M35 responde Quase nunca. A legenda traz a descrição da imagem com #PraTodosVerem">
+        <figure class="descrita"><img src="images/samsung.jpg" alt="Post da Samsung no Instagram: uma tomada pergunta Oi, vem sempre aqui?, e um Galaxy M35 responde Quase nunca. A legenda traz a descrição da imagem com #PraTodosVerem"></figure>
         <p>Nesta publicação, a Samsung publicou uma foto divulgando o modelo de Smartphone M35.</p>
       </article>
       <article>
         <h2>Superior Tribunal de Justiça</h2>
-        <img src="images/stj.jpg" alt="Post do STJ no Instagram: mãos seguram um recorte de cabeça com uma árvore dentro, e o texto diz que pessoa com Alzheimer tem direito à isenção de IR quando a doença causa alienação mental. A legenda traz a descrição da imagem">
+        <figure class="descrita"><img src="images/stj.jpg" alt="Post do STJ no Instagram: mãos seguram um recorte de cabeça com uma árvore dentro, e o texto diz que pessoa com Alzheimer tem direito à isenção de IR quando a doença causa alienação mental. A legenda traz a descrição da imagem"></figure>
         <p>Neste post, o STJ fez uma publicação de imagem informativa sobre pessoas com Alzheimer.</p>
       </article>
       <article>
         <h2>Caixa</h2>
-        <img src="images/caixa.jpg" alt="Post da Caixa no Instagram: estudante de óculos sorri ao lado de um texto sobre os pagamentos do Programa Pé-de-Meia. A legenda traz a descrição da imagem com #PraTodosVerem">
+        <figure class="descrita"><img src="images/caixa.jpg" alt="Post da Caixa no Instagram: estudante de óculos sorri ao lado de um texto sobre os pagamentos do Programa Pé-de-Meia. A legenda traz a descrição da imagem com #PraTodosVerem"></figure>
         <p>Nesta imagem publicada, o banco Caixa informa sobre o programa pé de meia.</p>
       </article>
     </div>
     <p>Como retratado nas imagens acima, todas contém uma imagem e legenda, e no final do post, há a hashtag ParaTodosVerem, descrevendo o que contém na imagem. Vemos a partir dessa análise como a audiodescrição auxilia na compreensão do conteúdo publicado, como também ajuda o publico vidente a compreender melhor a postagem.</p>
-    <p><a href="index.html#onde">Voltar para a página inicial</a></p>
+    <nav class="outros" aria-label="Outros meios">
+      <h2>Veja também</h2>
+      <ul>
+        <li><a href="museus.html">Museus</a></li>
+        <li><a href="extensoes.html">Extensões</a></li>
+        <li><a href="cinema.html">Cinema</a></li>
+        <li><a href="index.html">Página inicial</a></li>
+      </ul>
+    </nav>
+    </div>
   </main>
 
-  <footer>
+  <footer class="rodape">
     <p>Ver com audiodescrição, por Giuliana Ferreira Corrêa</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

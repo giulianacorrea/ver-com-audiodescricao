@@ -9,13 +9,14 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
-    <div class="logos">
-      <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
-      <img src="images/cnpq.png" alt="CNPq">
-    </div>
-    <nav aria-label="Menu principal">
-      <ul>
+  <header class="topo">
+    <div class="largura">
+      <a class="logos" href="index.html" aria-label="Ver com audiodescrição, página inicial">
+        <img src="images/ifam.jpg" alt="Instituto Federal do Amazonas">
+        <img src="images/cnpq.png" alt="CNPq">
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
         <li><a href="index.html#introducao">Introdução</a></li>
         <li><a href="index.html#comosurgiu">Como surgiu?</a></li>
         <li><a href="index.html#leis">Leis</a></li>
@@ -23,41 +24,57 @@
         <li><a href="index.html#onde">Onde se encontra?</a></li>
         <li><a href="index.html#autora">Sobre a autora</a></li>
         <li><a href="index.html#contato">Feedback</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="conteudo">
-    <div class="audio">
-      <p id="ouca">Ouça a página</p>
-      <audio controls preload="metadata" src="files/cinema.mp3" aria-labelledby="ouca"></audio>
-    </div>
 
-    <h1>Cinema e audiodescrição</h1>
-    <p>O cinema é uma arte visual que combina imagens e som para contar histórias e evocar emoções. No entanto, pessoas com deficiência visual podem enfrentar barreiras para apreciar essa forma de entretenimento. A audiodescrição surge como uma solução inclusiva, narrando elementos visuais importantes em momentos estratégicos do filme. Assim, ela permite que todos, independentemente de suas habilidades visuais, possam desfrutar plenamente das produções cinematográficas, promovendo maior acessibilidade e inclusão.</p>
-    <p>Vejam a seguir 3 cinemas brasileiros que fazem uso desse recurso tecnológico:</p>
+    <div class="abertura-interna">
+      <div class="largura">
+        <h1>Cinema e audiodescrição</h1>
+        <p>O cinema é uma arte visual que combina imagens e som para contar histórias e evocar emoções. No entanto, pessoas com deficiência visual podem enfrentar barreiras para apreciar essa forma de entretenimento. A audiodescrição surge como uma solução inclusiva, narrando elementos visuais importantes em momentos estratégicos do filme. Assim, ela permite que todos, independentemente de suas habilidades visuais, possam desfrutar plenamente das produções cinematográficas, promovendo maior acessibilidade e inclusão.</p>
+      <div class="audio">
+        <p id="ouca">Ouça a página</p>
+        <audio controls preload="metadata" src="files/cinema.mp3" aria-labelledby="ouca"></audio>
+      </div>
+      </div>
+    </div>
+    <div class="largura">
+    <p class="chamada">Vejam a seguir 3 cinemas brasileiros que fazem uso desse recurso tecnológico:</p>
     <div class="cartoes">
       <article>
         <h2>Cine Passeio - Curitiba</h2>
-        <img src="images/cine-passeio.jpg" alt="Pessoas sentadas em poltronas verdes de cinema usam aparelhos de acessibilidade enquanto são filmadas">
+        <figure class="descrita"><img src="images/cine-passeio.jpg" alt="Pessoas sentadas em poltronas verdes de cinema usam aparelhos de acessibilidade enquanto são filmadas"></figure>
         <p>Cine Passeio em Curitiba, conta com tecnologias assistivas. Os equipamentos adquiridos pelo Cine, são display para legendas e receptor para audiodescrição. O acesso deve ser solicitado no momento da compra do ingresso na bilheteria do próprio cinema.</p>
       </article>
       <article>
         <h2>Ponto Cine - Rio de Janeiro</h2>
-        <img src="images/ponto-cine.png" alt="Mulher de blusa vermelha e fones de ouvido segura um tablet na sala de cinema">
+        <figure class="descrita"><img src="images/ponto-cine.png" alt="Mulher de blusa vermelha e fones de ouvido segura um tablet na sala de cinema"></figure>
         <p>O Ponto Cine, em Guadalupe, região Norte de Rio de Janeiro, é 100% acessível. O espaço usa o aplicativo WhatsCine, instalado em smartphones ou tablets, com tradução em libras (língua brasileira de sinais) e legendas, além de audiodescrição por fones de ouvido.</p>
       </article>
       <article>
         <h2>Kinoplex - Manaus</h2>
-        <img src="images/kinoplex.png" alt="Mulher de máscara e fones de ouvido lê um texto ao microfone na sala de cinema">
+        <figure class="descrita"><img src="images/kinoplex.png" alt="Mulher de máscara e fones de ouvido lê um texto ao microfone na sala de cinema"></figure>
         <p>As salas de cinema do Kinoplex, do Amazonas Shopping, são disponíveis serviços de audiodescrição para deficientes visuais. Com isso, os deficientes que antes precisavam da companhia de um parente ou amigo para descrever as cenas de um filme, agora podem ir sozinhos e contar com esse serviço.</p>
       </article>
     </div>
-    <p><a href="index.html#onde">Voltar para a página inicial</a></p>
+    <nav class="outros" aria-label="Outros meios">
+      <h2>Veja também</h2>
+      <ul>
+        <li><a href="museus.html">Museus</a></li>
+        <li><a href="redes-sociais.html">Redes sociais</a></li>
+        <li><a href="extensoes.html">Extensões</a></li>
+        <li><a href="index.html">Página inicial</a></li>
+      </ul>
+    </nav>
+    </div>
   </main>
 
-  <footer>
+  <footer class="rodape">
     <p>Ver com audiodescrição, por Giuliana Ferreira Corrêa</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
