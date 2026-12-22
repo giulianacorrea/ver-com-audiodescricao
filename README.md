@@ -4,11 +4,11 @@ Este é um projeto dedicado a tornar o conteúdo visual mais acessível para pes
 ### Sobre o site:
 Foi desenvolvido como produto final da minha pesquisa de Iniciação Cientifica (PIBIC/CNPQ) e também para a conclusão do curso técnico em informática(IFAM). O projeto tem como objetivo promover acessibilidade por meio da audiodescrição, tornando obras audiovisuais mais inclusivas para pessoas com deficiência visual.
 
-O site foi feito no **Nicepage**. Este repositório guarda uma cópia parcial do código: a versão completa é a do site publicado.
+A primeira versão foi feita no **Nicepage**. Esta versão usa apenas **HTML e CSS**, com descrição em todas as imagens. Para ver no computador, basta abrir o arquivo `index.html`.
 ***
 ## 📁 O que você encontrará no site?
 * 🎧**O que é a Audiodescrição**: Uma introdução clara sobre o conceito e sua importância.
-* 🎙 **Minha própria audiodescrição**: Todas as páginas do site contam com audiodescrições feitas por mim, demonstrando na prática como essa ferramenta pode ser aplicada em ambientes digitais.
+* 🎙 **Minha própria audiodescrição**: As páginas inicial, Extensões e Cinema contam com audiodescrições feitas por mim, demonstrando na prática como essa ferramenta pode ser aplicada em ambientes digitais.
 *  📚 **Contextualização**:Linha do tempo com dados e momentos importantes desde o surgimento da audiodescrição até os dias atuais.
 *  ⚖**As Leis**: Informações sobre a legislação vigente relacionada à audiodescrição e à acessibilidade no Brasil.
 *  🎞 **Comparação da obra**: Análise de uma obra audiovisual com e sem audiodescrição, destacando os impactos na experiência de usuários com deficiência visual.
